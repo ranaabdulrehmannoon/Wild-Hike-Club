@@ -4,13 +4,12 @@
  */
 export const SHOW_GALLERY = true;
 
-/** The club's official WhatsApp number (same as SITE.contact.phone). */
+/** Placeholder. Set the real number in NEXT_PUBLIC_WHATSAPP_NUMBER. */
 const OFFICIAL_WHATSAPP = "923000000000";
 
 /**
- * One setting for every WhatsApp link. An old placeholder (923000000000)
- * left in a hosting environment variable is ignored, so help links can
- * never point at a dummy number again.
+ * One setting for every WhatsApp link. Without a real number in the
+ * environment, links use the placeholder above and won't reach the club.
  */
 function whatsappFromEnv(): string {
   const env = (process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "").replace(/\D/g, "");
@@ -30,10 +29,10 @@ export const SITE = {
   whatsappNumber: whatsappFromEnv(),
 };
 
-/** The club's JazzCash account, which is also its Raast ID: the official WhatsApp number in local form. */
+/** Placeholder. Set the real JazzCash / Raast number in NEXT_PUBLIC_PAYMENT_RAAST_ID. */
 const OFFICIAL_JAZZCASH = "03000000000";
 
-/** Raast ID / JazzCash number from the environment; the old 03000000000 placeholder falls back to the real one. */
+/** Raast ID / JazzCash number from the environment; set the real number there, the default below is only a placeholder. */
 function raastFromEnv(): string {
   let digits = (process.env.NEXT_PUBLIC_PAYMENT_RAAST_ID ?? "").replace(/\D/g, "");
   if (digits.startsWith("92")) digits = "0" + digits.slice(2);

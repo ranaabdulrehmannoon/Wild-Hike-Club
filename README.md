@@ -76,8 +76,8 @@ WILD Hike Club is a hiking, travel and social community based at NUST, Islamabad
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/wild-hike-club.git
-cd wild-hike-club
+git clone https://github.com/ranaabdulrehmannoon/Wild-Hike-Club.git
+cd Wild-Hike-Club
 npm install
 ```
 
@@ -186,3 +186,7 @@ middleware.ts     Session refresh and protected routes
 
 - [Intelligent UI features](docs/intelligent-ui.md): the trip finder, smart search, weather advice and voice assistant
 - [Heuristic evaluation](docs/heuristic-evaluation.md): usability findings, fixes and accessibility work
+
+## License
+
+Released under the [MIT License](LICENSE).
